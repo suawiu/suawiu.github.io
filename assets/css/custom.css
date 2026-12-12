@@ -917,10 +917,6 @@ b {
   transform: rotateX(180deg);
 }
 
-.logo-perspective.is-flipped .tap-hint {
-  opacity: 0;
-}
-
 .logo-face {
   -webkit-backface-visibility: hidden;
   backface-visibility: hidden;
