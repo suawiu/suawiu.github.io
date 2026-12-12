@@ -194,7 +194,7 @@ Projects
 <div class="text-slate-600 dark:text-slate-400 text-sm mt-1">Investigated a fabrication approach combining anisotropic silicon etching, inclined-surface metallization, and indium microbump bonding for die placement and electrical interconnection.</div>
 <div class="text-slate-600 dark:text-slate-400 text-sm mt-1">Performed preliminary geometric and interconnect calculations to assess die pitch, routing-length differences, and signal propagation skew.</div>
 <div class="text-slate-600 dark:text-slate-400 text-sm mt-1">Explored inter-die cooling channels for thermal management and examined fabrication and assembly constraints.</div>
-<div class="text-slate-600 dark:text-slate-400 text-sm mt-1">Preparing invention disclosure documents and technical materials for a patent application on the proposed memory packaging architecture.</div>
+<div class="text-slate-600 dark:text-slate-400 text-sm mt-1">Filed a Korean patent application (10-2026-0257869) on the proposed memory packaging architecture.</div>
 </div>
 </li>
 </ul>
