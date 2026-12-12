@@ -209,16 +209,16 @@ Projects
 Patents
 </h2>
 <ul class="space-y-6">
-<!-- PLACEHOLDER: replace every [ ... ] below with real patent details. Copy the whole <li>...</li> block once per patent, newest first. -->
+<!-- To add a patent, copy the whole <li>...</li> block below, newest first. -->
 <li class="flex items-start group">
 <span class="mr-4 mt-2 h-2.5 w-2.5 rounded-full bg-cyan-500 shrink-0 group-hover:scale-125 transition-transform"></span>
 <div class="w-full">
 <div class="flex flex-col md:flex-row md:justify-between md:items-baseline">
-<strong class="text-lg text-slate-900 dark:text-slate-100 group-hover:text-cyan-600 dark:group-hover:text-cyan-400 transition-colors">[Patent Title]</strong>
-<span class="text-slate-500 font-mono text-sm whitespace-nowrap">[Filed Mon YYYY]</span>
+<strong class="text-lg text-slate-900 dark:text-slate-100 group-hover:text-cyan-600 dark:group-hover:text-cyan-400 transition-colors">Support Structure Having Inclined Receiving Portions and Semiconductor Package Including the Same</strong>
+<span class="text-slate-500 font-mono text-sm whitespace-nowrap">Dec 10, 2026</span>
 </div>
-<div class="text-slate-700 dark:text-slate-300">[Country] Patent Application No. [10-YYYY-XXXXXXX] <span class="ml-2 inline-block rounded-full border border-cyan-500 px-2 py-0.5 text-xs font-medium text-cyan-600 dark:text-cyan-400 align-middle">[Pending / Granted]</span></div>
-<div class="text-slate-600 dark:text-slate-400 text-sm mt-1">Inventors: [Name A], <strong>Seungmin Cha</strong>, [Name B]</div>
+<div class="text-slate-700 dark:text-slate-300">KR Patent Application No. 10-2026-0257869 <span class="ml-2 inline-block rounded-full border border-cyan-500 px-2 py-0.5 text-xs font-medium text-cyan-600 dark:text-cyan-400 align-middle">Pending</span></div>
+<div class="text-slate-600 dark:text-slate-400 text-sm mt-1">Jungwoo Oh, Seobeen Yun, <strong>Seungmin Cha</strong>, Dayeon Son</div>
 </div>
 </li>
 </ul>
