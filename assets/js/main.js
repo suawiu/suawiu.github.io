@@ -8,6 +8,10 @@ const initSite = () => {
       hamburgerBtn.classList.toggle('toggle-btn')
   }
 
+  // #mobile-menu no longer exists (the fullscreen menu in theme.js replaced it),
+  // so skip this instead of throwing "Cannot read properties of null".
+  if (!hamburgerBtn || !mobileMenu) return
+
   hamburgerBtn.addEventListener('click', toggleMenu)
   mobileMenu.addEventListener('click', toggleMenu)
 }

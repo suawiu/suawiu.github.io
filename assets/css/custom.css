@@ -904,7 +904,16 @@ b {
   display: inline-block;
 }
 
-.logo-perspective:hover .logo-flipper {
+/* Hover flip only on devices that can really hover. On touch screens a tap
+   leaves a "sticky" :hover behind, so the name could flip once but never
+   flip back. Touch screens use the .is-flipped class (toggled in custom.js). */
+@media (hover: hover) and (pointer: fine) {
+  .logo-perspective:hover .logo-flipper {
+    transform: rotateX(180deg);
+  }
+}
+
+.logo-perspective.is-flipped .logo-flipper {
   transform: rotateX(180deg);
 }
 

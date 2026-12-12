@@ -15,3 +15,16 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 });
+
+
+// Home hero name ("Suawiu." <-> "Sngmin."): on touch screens, every tap
+// flips it to the other side. Mouse users keep the hover flip from CSS.
+document.addEventListener('DOMContentLoaded', () => {
+    const canHover = window.matchMedia('(hover: hover) and (pointer: fine)');
+    document.querySelectorAll('.hero-flip').forEach((el) => {
+        el.addEventListener('click', () => {
+            if (canHover.matches) return;
+            el.classList.toggle('is-flipped');
+        });
+    });
+});

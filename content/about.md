@@ -29,6 +29,12 @@ icon: ""
   z-index: 50;
 }
 .tip-link:hover::after { opacity: 1; }
+/* Touch screens have no hover, and an invisible (opacity 0) tooltip still
+   takes up layout space. Near the right edge it made the page wider than the
+   phone screen, leaving a blank strip on the right when zoomed out. */
+@media not all and (hover: hover) and (pointer: fine) {
+  .tip-link::after { display: none; }
+}
 </style>
 
 <div class="space-y-16 max-w-4xl mx-auto py-0">
